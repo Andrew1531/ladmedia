@@ -428,7 +428,7 @@ const allGuides: Guide[] = [
     "title": "Service-area pages: how to cover the NJ towns you serve",
     "description": "When separate pages for each NJ town help your local SEO, when they only add thin copies, and how to write town pages that both customers and Google value.",
     "category": "Home services",
-    "published": "2026-12-16",
+    "published": "2026-12-11",
     "readMinutes": 5,
     "intro": "If you serve twenty towns across Essex, Hudson and Union counties, it is tempting to make twenty nearly identical pages that only swap the town name. Google treats those as doorway pages, and they can hold your whole site back. Town pages can work, but only when each one gives a customer in that town something real.",
     "sections": [

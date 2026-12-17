@@ -48,7 +48,7 @@ test('homepage targets Newark in one crawlable H1 while preserving the hero word
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
   assert.ok(html.includes('<h1>Digital Marketing Agency in Newark, NJ</h1>'));
   assert.ok(html.includes('<h2>BUILT AROUND YOUR GOALS</h2>'));
-  assert.match(HOME_TITLE, /^Digital Marketing Agency in Newark, NJ/);
+  assert.match(HOME_TITLE, /^Crypto & Web3 Marketing Agency \| NYC & Newark NJ/);
 });
 
 test('homepage includes substantive service content, FAQs, and internal service links', () => {

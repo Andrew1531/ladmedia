@@ -160,7 +160,7 @@ const defaultPages = [
   },
   ...servicesData.map((service) => ({
     route: `/services/${service.id}/`,
-    title: `${service.title} for Crypto & Web3 | LAD Media`,
+    title: `${service.searchTitle ?? service.title} for Crypto & Web3 | LAD Media`,
     description: service.description,
     service,
     content: servicePageContent[service.id],

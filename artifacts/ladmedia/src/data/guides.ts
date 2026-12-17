@@ -1133,6 +1133,167 @@ const allGuides: Guide[] = [
       }
     ]
   },
+  {
+    "slug": "crypto-marketing-strategies-new-york",
+    "pageTitle": "Crypto Marketing Strategies New York Teams Can Use in 2027",
+    "title": "Crypto marketing strategies for New York teams",
+    "description": "Crypto marketing strategies for New York teams: how to pick one audience, choose channels, follow the state's new ad guidance, and plan your first 90 days.",
+    "category": "Startups & Web3",
+    "published": "2026-12-17",
+    "readMinutes": 7,
+    "intro": "New York is a demanding place to market a crypto product. Your audience can include traders, developers, finance professionals and journalists, and the state has its own rules for licensed crypto companies. This guide covers the strategies we would look at first, the rules to check before you spend, and a simple 90 day plan.",
+    "sections": [
+      {
+        "id": "audience",
+        "heading": "Start with one New York audience",
+        "intro": "\"Crypto people in New York\" is too broad to write for. Pick the group that matters most for your next milestone and build the message around them.",
+        "items": [
+          {
+            "title": "Finance and institutional teams",
+            "text": "They want to know how the product works, who is responsible, how assets are held and what the risks are. Give them clear documents, named people and plain answers."
+          },
+          {
+            "title": "Developers and builders",
+            "text": "They want documentation, working code and an honest account of what is finished. A good demo or repository does more than a slogan."
+          },
+          {
+            "title": "Retail users",
+            "text": "They need a simple explanation of what the product does, what it costs and what can go wrong, before any request to sign up or connect a wallet."
+          },
+          {
+            "title": "Local businesses",
+            "text": "They care about the problem you solve, such as payments or loyalty, and rarely about the chain it runs on. Lead with the result."
+          }
+        ]
+      },
+      {
+        "id": "strategies",
+        "heading": "Six crypto marketing strategies to consider",
+        "intro": "You do not need all six. Two or three done properly will teach you more than a little of everything.",
+        "items": [
+          {
+            "title": "Answer the questions people already search for",
+            "text": "Publish pages that explain your product, compare options fairly and define terms. Search content takes time to build, but it keeps working after a campaign ends and gives every other channel something to link to."
+          },
+          {
+            "title": "Use small events with a clear purpose",
+            "text": "A focused meetup, demo night or workshop can be easier to learn from than a large sponsorship. Decide in advance who should attend, what they should leave knowing and how you will follow up within a few days."
+          },
+          {
+            "title": "Give journalists a real story",
+            "text": "New York has many finance and technology reporters, and they receive many pitches. Lead with something they can check: a launch, original data, a customer who will talk, or a useful view on a rule change."
+          },
+          {
+            "title": "Work with creators who explain, not hype",
+            "text": "Choose creators whose audience matches yours. Agree the facts in writing, review the content for accuracy, and require a clear disclosure whenever someone is paid or given something of value, tokens included."
+          },
+          {
+            "title": "Build a community around one useful habit",
+            "text": "A weekly update, office hours or a build log gives people a reason to come back to Discord or Telegram. Measure how many return and take part, not only how many join."
+          },
+          {
+            "title": "Use paid ads only where your product is allowed",
+            "text": "Ad platforms treat crypto products differently. At the time of writing, Google Ads requires certification for exchanges and wallets and does not accept ads for some products, such as initial coin offerings. Check the current policy before you build a campaign."
+          }
+        ]
+      },
+      {
+        "id": "rules",
+        "heading": "New York's 2026 guidance on crypto advertising",
+        "intro": "On November 12, 2026, the New York State Department of Financial Services (DFS) issued guidance on advertising and marketing. It applies to companies that hold a BitLicense or a New York limited purpose trust charter, and DFS expects their policies to be in line with it by May 2027. If you are not licensed, ask a lawyer which rules apply to you. The points below are still a sensible standard for any crypto team.",
+        "items": [
+          {
+            "title": "Make claims you can prove",
+            "text": "The guidance calls for claims that are fair, based on evidence and possible to verify. Keep the proof behind every number on file."
+          },
+          {
+            "title": "Show the risks next to the benefits",
+            "text": "Materials that mention benefits should discuss risk in a balanced way, and should not suggest guaranteed gains. Risk information should not sit behind a \"click for more\" step."
+          },
+          {
+            "title": "Be complete about fees",
+            "text": "Do not promote one low or zero fee while leaving out others, such as spreads or markups."
+          },
+          {
+            "title": "Describe your status accurately",
+            "text": "Never suggest a license, approval or registration that you do not have."
+          },
+          {
+            "title": "Check your promoters",
+            "text": "DFS expects licensed companies to vet third-party promoters before hiring them and to keep monitoring what they publish. Testimonials should disclose any payment."
+          },
+          {
+            "title": "Approve and keep records",
+            "text": "Have a second person review materials before they go out, and save the approvals. This helps any team when a question comes up months later."
+          }
+        ]
+      },
+      {
+        "id": "plan",
+        "heading": "A simple 90 day plan",
+        "items": [
+          {
+            "title": "Days 1 to 30: get the basics right",
+            "text": "Choose one audience. Write a one-sentence explanation of the product. Fix the website so it states what is live, what is planned and who is behind it. Set up tracking for the action you care about."
+          },
+          {
+            "title": "Days 31 to 60: test two channels",
+            "text": "For example, publish four search pages and host one small event. Set a budget, an end date and a measure of success for each before you begin."
+          },
+          {
+            "title": "Days 61 to 90: keep what worked",
+            "text": "Compare the cost of a qualified conversation, sign-up or active user across both channels. Put more into the better one and stop the other. Turn the questions you heard into new pages."
+          }
+        ]
+      },
+      {
+        "id": "mistakes",
+        "heading": "Mistakes to avoid",
+        "items": [
+          {
+            "title": "Talking about price",
+            "text": "Promises about token price or returns create legal risk and attract the wrong audience. Talk about what the product does."
+          },
+          {
+            "title": "Buying followers or community members",
+            "text": "Inflated numbers hide whether the message is working, and serious partners notice."
+          },
+          {
+            "title": "Calling something live when it is not",
+            "text": "Label testnets, betas and roadmaps clearly. People remember being misled longer than they remember a delay."
+          },
+          {
+            "title": "Leaving legal review to the last day",
+            "text": "Bring your lawyer in when the campaign is planned, not the night before it starts."
+          }
+        ]
+      },
+      {
+        "id": "who-leads",
+        "heading": "Who should lead the work",
+        "paragraphs": [
+          "Early teams often split marketing between a founder, a community manager and one or two agencies, with nobody deciding what matters most. If that sounds familiar, choose one person to own the plan, the budget and the approvals.",
+          "That can be a founder, a full-time hire or a fractional CMO who leads part time. What matters is that one person can say no to a channel that does not fit.",
+          "This guide is general information, not legal or financial advice. Rules and ad policies change, so check the current versions with DFS and each platform, and speak to a qualified lawyer about your product."
+        ]
+      }
+    ],
+    "closing": "LAD Media is a crypto and Web3 marketing agency in Newark, NJ, working with teams in New York and remotely. Tell us about your product, your audience and your timeline.",
+    "related": [
+      {
+        "path": "/services/cmo/",
+        "label": "Fractional CMO services"
+      },
+      {
+        "path": "/services/crypto-event-marketing/",
+        "label": "Crypto and Web3 event marketing"
+      },
+      {
+        "path": "/services/token-launch/",
+        "label": "Token launch strategy"
+      }
+    ]
+  },
 ];
 
 declare const __GUIDES_CUTOFF__: string | undefined;

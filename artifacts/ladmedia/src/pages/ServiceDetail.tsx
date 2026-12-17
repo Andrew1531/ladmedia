@@ -46,10 +46,11 @@ export default function ServiceDetail() {
           <div className="w-20 h-20 rounded-3xl bg-white/10 flex items-center justify-center mb-8">
             {getIcon(service.iconName, { className: "w-10 h-10 text-white" })}
           </div>
-          <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tight">{service.title}</h1>
+          <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tight">{service.heading ?? service.title}</h1>
           <p className="text-xl md:text-2xl text-white/60 max-w-3xl leading-relaxed">
             {service.description}
           </p>
+          {service.intro && <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">{service.intro}</p>}
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">
             <span className="font-bold text-white">Best for:</span> {content.idealFor[0]}.
           </p>
@@ -118,6 +119,23 @@ export default function ServiceDetail() {
             ))}
           </div>
         </section>
+
+        {/* Extra detail */}
+        {content.details?.map((block) => (
+          <section key={block.heading} className="mb-24">
+            <h2 className="mb-8 max-w-3xl text-3xl md:text-5xl font-black">{block.heading}</h2>
+            {block.paragraphs?.map((text) => <p key={text} className="mb-8 max-w-3xl text-lg leading-relaxed text-white/70">{text}</p>)}
+            <div className="grid md:grid-cols-2 gap-6">
+              {block.items?.map((item) => (
+                <article key={item.title} className="bg-white/5 border border-white/10 rounded-3xl p-8">
+                  <h3 className="mb-4 text-2xl font-bold">{item.title}</h3>
+                  <p className="leading-relaxed text-white/65">{item.text}</p>
+                  {item.href && <a href={item.href} target="_blank" rel="noopener" className="mt-5 inline-flex items-center gap-2 font-bold underline underline-offset-4">{item.linkLabel} <ArrowRight className="w-4 h-4" /></a>}
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
 
         {/* Outcomes */}
         <section className="mb-24 bg-gradient-to-br from-white/10 to-white/5 border border-white/10 rounded-3xl p-8 md:p-12">

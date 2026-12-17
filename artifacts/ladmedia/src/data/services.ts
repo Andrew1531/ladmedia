@@ -128,6 +128,9 @@ export const servicesData = [
   {
     id: "cmo",
     title: "Fractional CMO",
+    searchTitle: "Fractional CMO Services",
+    heading: "Fractional CMO Services",
+    intro: "Our fractional CMO services give crypto, Web3 and growing companies senior marketing leadership part time, covering growth marketing strategy, budgets, vendors and reporting.",
     iconName: "Briefcase",
     description: "Coordinate Web3 marketing without a full-time CMO. LAD Media offers fractional leadership for strategy, roadmap, budgets, vendor management, and reporting.",
     features: [

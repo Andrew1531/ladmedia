@@ -59,7 +59,7 @@ export default function Seo() {
       title = 'Marketing Services for Crypto & Beyond | LAD Media';
       description = SERVICES_DESCRIPTION;
     } else if (service) {
-      title = `${service.title} for Crypto & Web3 | LAD Media`;
+      title = `${service.searchTitle ?? service.title} for Crypto & Web3 | LAD Media`;
       description = service.description;
     } else if (cleanPath === '/case-studies/') {
       title = 'Website Design Case Studies | LAD Media';

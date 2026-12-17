@@ -68,13 +68,17 @@ export function renderServicesContent() {
 
 export function renderServiceContent(service, content) {
   if (!content) throw new Error(`Missing long-form content for service: ${service.id}`);
-  return wrap(service.title,
+  return wrap(service.heading ?? service.title,
     paragraph(service.description) +
+    (service.intro ? paragraph(service.intro) : '') +
     section(`A practical approach to ${service.title.toLowerCase()}`, content.overview.map(paragraph).join('')) +
     section('Who this service is for', list(content.idealFor)) +
     section('What an engagement may include', list(service.features)) +
     section('How the engagement works',
       content.approach.map(step => `<section><h3>${escapeHtml(step.title)}</h3>${paragraph(step.description)}</section>`).join('')) +
+    (content.details ?? []).map(block => section(block.heading,
+      (block.paragraphs ?? []).map(paragraph).join('') +
+      (block.items ?? []).map(item => `<section><h3>${escapeHtml(item.title)}</h3>${paragraph(item.text)}${item.href ? `<p>${link(item.href, item.linkLabel)}</p>` : ''}</section>`).join(''))).join('') +
     section('Useful outcomes', list(content.outcomes)) +
     section(`${service.title} FAQ`,
       content.faqs.map(faq => `<section><h3>${escapeHtml(faq.question)}</h3>${paragraph(faq.answer)}</section>`).join('')) +

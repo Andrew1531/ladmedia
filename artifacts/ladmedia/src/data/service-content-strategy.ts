@@ -1,6 +1,11 @@
 export type ServicePageContent = {
   eyebrow: string;
   overview: string[];
+  details?: Array<{
+    heading: string;
+    paragraphs?: string[];
+    items?: Array<{ title: string; text: string; href?: string; linkLabel?: string }>;
+  }>;
   idealFor: string[];
   approach: Array<{
     title: string;
@@ -73,6 +78,87 @@ export const serviceContentStrategy: Record<string, ServicePageContent> = {
       "A fractional CMO gives a Web3 company senior marketing leadership without requiring a full-time executive hire. LAD Media can help establish the marketing direction, connect that direction to business priorities, and create the operating rhythm a founder-led or growing team needs to execute with more focus.",
       "The engagement is designed around the realities of crypto marketing: a technical product, several audiences, fast-moving channels, and a need to coordinate internal contributors with specialist agencies and vendors. We work with leadership to prioritize the right work, define useful measures, allocate attention and budget thoughtfully, and communicate progress in language that makes sense to the wider business."
     ],
+    details: [
+      {
+        "heading": "When a fractional CMO makes sense",
+        "items": [
+          {
+            "title": "The founder is still the marketing department",
+            "text": "Every post, pitch and agency call goes through one person, and product work slows down because of it."
+          },
+          {
+            "title": "Several agencies, no single plan",
+            "text": "PR, community, creators and ads each report their own numbers, but nobody connects them to one goal."
+          },
+          {
+            "title": "A launch or raise is coming",
+            "text": "You need senior judgment on message, timing and sequence now, and a full-time search would take too long."
+          },
+          {
+            "title": "You are not ready for a full-time CMO",
+            "text": "The work needs an experienced lead for part of the week, not a permanent executive salary."
+          }
+        ]
+      },
+      {
+        "heading": "Fractional CMO, full-time CMO, agency or consultant?",
+        "items": [
+          {
+            "title": "Fractional CMO",
+            "text": "Leads your marketing part time. Owns the plan, priorities, budget decisions and reporting, and directs the people doing the work."
+          },
+          {
+            "title": "Full-time CMO",
+            "text": "The same role as a permanent employee. A better fit once you have a larger team to manage every day."
+          },
+          {
+            "title": "Marketing agency",
+            "text": "Delivers defined work such as SEO, PR or design. Works best when someone on your side sets direction."
+          },
+          {
+            "title": "Marketing consultant",
+            "text": "Reviews a problem and gives advice. Your team then carries it out."
+          }
+        ]
+      },
+      {
+        "heading": "What the first 90 days can look like",
+        "items": [
+          {
+            "title": "Days 1 to 30: find the gaps",
+            "text": "Talk to the team and customers, review channels, spending and tracking, and agree on the few measures that matter."
+          },
+          {
+            "title": "Days 31 to 60: set one plan",
+            "text": "Write the positioning, choose channels, assign owners and set a budget. Stop work that does not support the plan."
+          },
+          {
+            "title": "Days 61 to 90: run it and report",
+            "text": "Lead a weekly working session, review results with founders and adjust the plan based on what the numbers show."
+          }
+        ]
+      },
+      {
+        "heading": "We build in Web3 ourselves",
+        "paragraphs": [
+          "Our advice comes from working on Web3 products as well as marketing them. These are two Cardano projects LAD Media has worked on."
+        ],
+        "items": [
+          {
+            "title": "ADASKET",
+            "text": "A LAD Media project: a planned Cardano index token with a public scoreboard of Cardano projects. Its website states openly what is built and what is still to come.",
+            "href": "https://adasket.net",
+            "linkLabel": "Visit ADASKET"
+          },
+          {
+            "title": "SPORTSBEEP",
+            "text": "A Cardano sports platform designed and engineered by LAD Media, with a website, white paper and community channels that explain the product and its token.",
+            "href": "https://sportsbeep.com",
+            "linkLabel": "Visit SPORTSBEEP"
+          }
+        ]
+      }
+    ],
     idealFor: [
       "Web3 founders who are still carrying marketing strategy and execution decisions themselves",
       "Growing teams that need executive-level direction before committing to a permanent CMO hire",
@@ -115,6 +201,18 @@ export const serviceContentStrategy: Record<string, ServicePageContent> = {
       {
         question: "When should a Web3 startup consider fractional marketing leadership?",
         answer: "It can be useful when founders are making disconnected channel decisions, a team has grown beyond informal coordination, or several partners need one accountable strategic lead. The right starting point depends on your goals, resources, and current marketing setup."
+      },
+      {
+        question: "How much does a fractional CMO cost?",
+        answer: "It depends on the hours, the scope and how many people and partners need direction. We agree on the scope, the monthly time and the price in writing before any work starts, so you can compare it with a full-time hire."
+      },
+      {
+        question: "Do you offer fractional CMO services in New York and New Jersey?",
+        answer: "Yes. LAD Media is based in Newark, NJ, and works with teams in New York City, across New Jersey and remotely. Share your location and how your team likes to work when you get in touch."
+      },
+      {
+        question: "Do you only work with crypto companies?",
+        answer: "No. Crypto and Web3 are our specialty, and we also work with service businesses, technology platforms and professional organizations that need senior marketing leadership part time."
       }
     ],
     relatedServiceIds: ["consulting", "design", "seo"]

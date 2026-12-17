@@ -5,6 +5,11 @@ import { serviceContentStrategy } from './service-content-strategy';
 export interface ServicePageContent {
   eyebrow: string;
   overview: string[];
+  details?: Array<{
+    heading: string;
+    paragraphs?: string[];
+    items?: Array<{ title: string; text: string; href?: string; linkLabel?: string }>;
+  }>;
   idealFor: string[];
   approach: Array<{
     title: string;

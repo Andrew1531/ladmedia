@@ -38,7 +38,7 @@ const staticContentStyle = `<style>
 </style>`;
 const siteUrl = 'https://ladmedia.co';
 // Bump when site pages change in a way worth telling search engines about.
-const siteUpdated = '2026-11-27';
+const siteUpdated = '2026-12-17';
 const sitemapMarker = '<!-- SERVICE_URLS -->';
 const caseStudySitemapMarker = '<!-- CASE_STUDY_URLS -->';
 const guideSitemapMarker = '<!-- GUIDE_URLS -->';
@@ -56,7 +56,7 @@ const pages = [
   },
   ...servicesData.map((service) => ({
     path: `/services/${service.id}/`,
-    title: `${service.title} for Crypto & Web3 | LAD Media`,
+    title: `${service.searchTitle ?? service.title} for Crypto & Web3 | LAD Media`,
     description: service.description,
     serviceName: service.title,
     faqs: servicePageContent[service.id]?.faqs ?? [],

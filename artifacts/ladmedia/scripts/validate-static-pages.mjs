@@ -155,12 +155,12 @@ async function fileExists(filePath) {
 const defaultPages = [
   {
     route: '/services/',
-    title: 'Marketing Services for Crypto & Beyond | LAD Media',
+    title: 'Digital Marketing Services & Agency | LAD Media',
     description: SERVICES_DESCRIPTION,
   },
   ...servicesData.map((service) => ({
     route: `/services/${service.id}/`,
-    title: `${service.title} for Crypto & Web3 | LAD Media`,
+    title: `${service.searchTitle} for Crypto & Web3 | LAD Media`,
     description: service.description,
     service,
     content: servicePageContent[service.id],

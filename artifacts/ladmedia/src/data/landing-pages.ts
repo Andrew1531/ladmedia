@@ -23,7 +23,7 @@ export const landingPages: LandingPage[] = [
     path: '/new-jersey-marketing-agency/',
     title: 'Marketing Agency in New Jersey | LAD Media',
     description: 'LAD Media is a Newark-based marketing agency helping New Jersey businesses get found on Google with local SEO, Google Business Profile, ads and web design.',
-    heading: 'Marketing for New Jersey businesses',
+    heading: 'Marketing Agency for New Jersey Businesses',
     eyebrow: 'New Jersey · Digital marketing',
     intro: 'LAD Media is a digital marketing agency based in Newark, NJ. We help businesses across New Jersey get found on Google, explain what they offer, and turn website visits into inquiries.',
     contextHeading: 'Four kinds of New Jersey business',

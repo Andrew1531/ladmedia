@@ -56,7 +56,7 @@ export function renderHomeContent() {
 }
 
 export function renderServicesContent() {
-  return wrap('Marketing Services',
+  return wrap('Digital Marketing Services',
     paragraph('We specialize in crypto and Web3. Our strategy, content, design, SEO, and paid media work also supports businesses beyond the space. Each service page explains its approach, who it is for, and common questions.') +
     `<ul>${servicesData.map(service => `<li><h2>${link(`/services/${service.id}/`, service.title)}</h2>${paragraph(service.description)}</li>`).join('')}</ul>` +
     section('Specialized marketing', `<ul>
@@ -68,8 +68,9 @@ export function renderServicesContent() {
 
 export function renderServiceContent(service, content) {
   if (!content) throw new Error(`Missing long-form content for service: ${service.id}`);
-  return wrap(service.title,
+  return wrap(service.heading,
     paragraph(service.description) +
+    paragraph(service.intro) +
     section(`A practical approach to ${service.title.toLowerCase()}`, content.overview.map(paragraph).join('')) +
     section('Who this service is for', list(content.idealFor)) +
     section('What an engagement may include', list(service.features)) +

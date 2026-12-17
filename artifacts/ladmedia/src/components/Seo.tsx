@@ -56,10 +56,10 @@ export default function Seo() {
       title = landingPage.title;
       description = landingPage.description;
     } else if (cleanPath === '/services/') {
-      title = 'Marketing Services for Crypto & Beyond | LAD Media';
+      title = 'Digital Marketing Services & Agency | LAD Media';
       description = SERVICES_DESCRIPTION;
     } else if (service) {
-      title = `${service.title} for Crypto & Web3 | LAD Media`;
+      title = `${service.searchTitle} for Crypto & Web3 | LAD Media`;
       description = service.description;
     } else if (cleanPath === '/case-studies/') {
       title = 'Website Design Case Studies | LAD Media';

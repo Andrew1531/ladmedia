@@ -22,7 +22,7 @@ export default function Services() {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 mb-8">
             <span className="text-sm font-medium tracking-widest uppercase text-white/80">Crypto specialty. Broader perspective.</span>
           </div>
-          <h1 className="text-5xl md:text-7xl font-black mb-8 tracking-tight">Marketing Services</h1>
+          <h1 className="text-5xl md:text-7xl font-black mb-8 tracking-tight">Digital Marketing Services</h1>
           <p className="text-xl text-white/60 max-w-2xl mx-auto mb-12">
             We specialize in crypto and Web3. Our strategy, content, design, SEO, and paid media work also supports businesses beyond the space.
           </p>

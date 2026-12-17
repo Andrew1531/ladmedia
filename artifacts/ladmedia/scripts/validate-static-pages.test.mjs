@@ -249,9 +249,9 @@ test('changed crawlable landing FAQ answer identifies its route even when schema
 test('every page title is between 30 and 60 characters', () => {
   const titles = [
     ['home', HOME_TITLE],
-    ['services', 'Marketing Services for Crypto & Beyond | LAD Media'],
+    ['services', 'Digital Marketing Services & Agency | LAD Media'],
     ['case studies', 'Website Design Case Studies | LAD Media'],
-    ...servicesData.map(item => [item.id, `${item.title} for Crypto & Web3 | LAD Media`]),
+    ...servicesData.map(item => [item.id, `${item.searchTitle} for Crypto & Web3 | LAD Media`]),
     ...caseStudies.map(item => [item.slug, `${item.client} Website Case Study | LAD Media`]),
     ...landingPages.map(item => [item.path, item.title]),
     ['guides', GUIDES_TITLE],

@@ -46,10 +46,11 @@ export default function ServiceDetail() {
           <div className="w-20 h-20 rounded-3xl bg-white/10 flex items-center justify-center mb-8">
             {getIcon(service.iconName, { className: "w-10 h-10 text-white" })}
           </div>
-          <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tight">{service.title}</h1>
+          <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tight">{service.heading}</h1>
           <p className="text-xl md:text-2xl text-white/60 max-w-3xl leading-relaxed">
             {service.description}
           </p>
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">{service.intro}</p>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">
             <span className="font-bold text-white">Best for:</span> {content.idealFor[0]}.
           </p>
